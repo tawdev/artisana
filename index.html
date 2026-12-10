@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dar Zine — Atelier d'Artisanat Marocain</title>
+  <meta
+    name="description"
+    content="Pièces uniques d'artisanat marocain façonnées à la main : céramique de Tamegroute, tapis amazighs, luminaires en laiton, maroquinerie, zellige de Fès et bois de thuya."
+  />
+  <meta name="theme-color" content="#F7F3EC" />
+
+  <!-- Minimal Moroccan 8-point star SVG favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F4A3C'/%3E%3Cg fill='none' stroke='%23F7F3EC' stroke-width='1.5'%3E%3Crect x='9' y='9' width='14' height='14'/%3E%3Crect x='9' y='9' width='14' height='14' transform='rotate(45 16 16)'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='1.8' fill='%23D2AE72'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Latin (Cormorant Garamond + Plus Jakarta Sans) & Arabic (Amiri + Cairo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">
+    Aller au contenu principal
+  </a>
+
+  <!-- Header -->
+  <header class="site-header is-over-hero" id="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" id="brand-link" aria-label="Dar Zine" data-i18n-aria="brand.name">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <rect x="8.5" y="8.5" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.35" />
+          <rect x="8.5" y="8.5" width="15" height="15" transform="rotate(45 16 16)" fill="none" stroke="currentColor" stroke-width="1.35" />
+          <circle cx="16" cy="16" r="1.8" fill="currentColor" />
+        </svg>
+        <span class="brand-name" data-i18n="brand.name">Dar Zine</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale" data-i18n-aria="a11y.primaryNav">
+        <a href="#accueil" class="nav-link" data-i18n="nav.home">Accueil</a>
+        <a href="#collections" class="nav-link" data-i18n="nav.collections">Collections</a>
+        <a href="#savoir-faire" class="nav-link" data-i18n="nav.craft">Savoir-faire</a>
+        <a href="#sur-mesure" class="nav-link" data-i18n="nav.bespoke">Sur-mesure</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" dir="ltr" role="group" aria-label="Choisir la langue" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a
+          href="#"
+          class="btn-header-wa"
+          data-wa-general
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon-wa" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.87-9.87 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+          </svg>
+          <span data-i18n="nav.whatsapp">WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Ouvrir le menu"
+          data-i18n-aria="a11y.openMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    aria-hidden="true"
+    inert
+    aria-label="Menu mobile"
+    data-i18n-aria="a11y.mobileNav"
+  >
+    <div class="drawer-head">
+      <span class="brand-name" data-i18n="brand.name">Dar Zine</span>
+      <button
+        type="button"
+        class="icon-close"
+        id="drawer-close"
+        aria-label="Fermer le menu"
+        data-i18n-aria="a11y.closeMenu"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#accueil" class="drawer-link" data-i18n="nav.home">Accueil</a>
+      <a href="#collections" class="drawer-link" data-i18n="nav.collections">Collections</a>
+      <a href="#savoir-faire" class="drawer-link" data-i18n="nav.craft">Savoir-faire</a>
+      <a href="#sur-mesure" class="drawer-link" data-i18n="nav.bespoke">Sur-mesure</a>
+      <a href="#contact" class="drawer-link" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="drawer-footer">
+      <div class="lang-switch lang-switch--drawer" dir="ltr" role="group" aria-label="Choisir la langue" data-i18n-aria="a11y.langSwitch">
+        <button type="button" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a
+        href="#"
+        class="btn btn-primary btn-full"
+        data-wa-general
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="hero.ctaSecondary"
+      >
+        Écrire sur WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero-media">
+        <img
+          src="./images/hero.jpg"
+          alt="Showroom artisanal marocain avec poterie en terre cuite, tapis tissé main et lanterne en laiton"
+          data-i18n-alt="hero.imageAlt"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow eyebrow--light">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Fès · Maroc — Depuis 1998</span>
+          </p>
+          <h1 class="hero-title" data-i18n="hero.title">
+            L'âme du geste, façonnée à la main.
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Objets singuliers en terre cuite, laine vierge, laiton martelé et bois de thuya, réalisés en petites séries avec nos maâlems partenaires.
+          </p>
+          <div class="hero-actions">
+            <a href="#collections" class="btn btn-primary">
+              <span data-i18n="hero.ctaPrimary">Explorer la collection</span>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </a>
+            <a
+              href="#"
+              class="btn btn-ghost-light"
+              data-wa-general
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="hero.ctaSecondary"
+            >
+              Écrire sur WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#collections" class="scroll-cue" aria-label="Défiler vers les collections" data-i18n-aria="a11y.scrollDown">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Pillars / Craft Commitments -->
+    <section class="values-band" aria-label="Engagements" data-i18n-aria="a11y.values">
+      <div class="container">
+        <div class="values-grid">
+          <article class="value-item reveal">
+            <span class="value-index" dir="ltr">01</span>
+            <h2 class="value-title" data-i18n="values.v1Title">Entièrement fait main</h2>
+            <p class="value-text" data-i18n="values.v1Text">
+              Chaque pièce porte l'empreinte discrète du geste artisanal — aucune série industrielle, deux créations ne sont jamais identiques.
+            </p>
+          </article>
+          <article class="value-item reveal">
+            <span class="value-index" dir="ltr">02</span>
+            <h2 class="value-title" data-i18n="values.v2Title">Matières nobles & locales</h2>
+            <p class="value-text" data-i18n="values.v2Text">
+              Argile brute, laine non teinte du Moyen Atlas, cuir tanné végétalement, laiton massif et essences de bois sélectionnées à la source.
+            </p>
+          </article>
+          <article class="value-item reveal">
+            <span class="value-index" dir="ltr">03</span>
+            <h2 class="value-title" data-i18n="values.v3Title">Livraison Maroc & export</h2>
+            <p class="value-text" data-i18n="values.v3Text">
+              Protection renforcée sur mesure pour les pièces fragiles et suivi direct via WhatsApp jusqu'à réception.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections / Catalogue -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span data-i18n="collections.eyebrow">Catalogue</span>
+            </p>
+            <h2 class="section-title" data-i18n="collections.title">Pièces sélectionnées</h2>
+          </div>
+          <p class="section-lead" data-i18n="collections.subtitle">
+            Découvrez notre première sélection. Cliquez sur une pièce pour consulter ses dimensions ou commander directement sur WhatsApp.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filtrer par catégorie" data-i18n-aria="a11y.filterBar">
+          <!-- Buttons rendered dynamically by js/app.js -->
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Cards rendered dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Savoir-faire / Story -->
+    <section class="section craft-section" id="savoir-faire">
+      <div class="container craft-grid">
+        <figure class="craft-figure reveal">
+          <div class="craft-image-frame">
+            <img
+              src="./images/atelier.jpg"
+              alt="Mains d'un maître potier marocain façonnant un vase en argile dans un atelier lumineux à Fès"
+              data-i18n-alt="craft.imageAlt"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="craft-caption" data-i18n="craft.caption">
+            Atelier de tournage partenaire — Médina de Fès
+          </figcaption>
+        </figure>
+
+        <div class="craft-copy reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="craft.eyebrow">Notre histoire</span>
+          </p>
+          <h2 class="section-title" data-i18n="craft.title">
+            Un héritage transmis avec patience et justesse.
+          </h2>
+          <p class="body-copy" data-i18n="craft.p1">
+            Née au cœur de Fès, la maison Dar Zine rassemble des artisans indépendants reconnus pour la finesse de leur maîtrise : potiers, tisserandes, dinandiers, selliers et maîtres zelligeurs.
+          </p>
+          <p class="body-copy" data-i18n="craft.p2">
+            Nous défendons un rythme respectueux de la matière — séchage lent au soleil, pigments minéraux et finitions soignées — pour imaginer des pièces intemporelles qui trouvent naturellement leur place dans les intérieurs contemporains.
+          </p>
+
+          <dl class="craft-stats">
+            <div class="stat-item">
+              <dt data-i18n="craft.stat1Label">Années de savoir-faire</dt>
+              <dd><span dir="ltr">25+</span></dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="craft.stat2Label">Artisans partenaires</dt>
+              <dd><span dir="ltr">18</span></dd>
+            </div>
+            <div class="stat-item">
+              <dt data-i18n="craft.stat3Label">Matières naturelles</dt>
+              <dd><span dir="ltr">100%</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke / Trade Projects -->
+    <section class="section bespoke-section" id="sur-mesure">
+      <div class="container">
+        <div class="bespoke-top reveal">
+          <div>
+            <p class="eyebrow eyebrow--brass">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span data-i18n="bespoke.eyebrow">Sur-mesure & professionnels</span>
+            </p>
+            <h2 class="section-title section-title--light" data-i18n="bespoke.title">
+              Des créations pensées pour vos espaces.
+            </h2>
+          </div>
+          <p class="bespoke-lead" data-i18n="bespoke.subtitle">
+            Riads, hôtels-boutiques, architectes d'intérieur ou cadeaux d'entreprise : nous adaptons dimensions, émaux et teintes selon votre cahier des charges.
+          </p>
+        </div>
+
+        <ol class="bespoke-steps">
+          <li class="bespoke-step reveal">
+            <span class="step-num" dir="ltr">01</span>
+            <h3 class="step-title" data-i18n="bespoke.s1Title">Échange & inspiration</h3>
+            <p class="step-text" data-i18n="bespoke.s1Text">
+              Partagez vos dimensions, références visuelles et quantités souhaitées par message ou lors d'un rendez-vous.
+            </p>
+          </li>
+          <li class="bespoke-step reveal">
+            <span class="step-num" dir="ltr">02</span>
+            <h3 class="step-title" data-i18n="bespoke.s2Title">Échantillons & devis</h3>
+            <p class="step-text" data-i18n="bespoke.s2Text">
+              Validation des nuances d'argile, tissages ou finitions laiton, accompagnée d'un délai clair et transparent.
+            </p>
+          </li>
+          <li class="bespoke-step reveal">
+            <span class="step-num" dir="ltr">03</span>
+            <h3 class="step-title" data-i18n="bespoke.s3Title">Façonnage & expédition</h3>
+            <p class="step-text" data-i18n="bespoke.s3Text">
+              Production suivie en photo à l'atelier, conditionnement sécurisé et livraison partout au Maroc et à l'étranger.
+            </p>
+          </li>
+        </ol>
+
+        <div class="bespoke-action reveal">
+          <a
+            href="#"
+            class="btn btn-cream"
+            data-wa-bespoke
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="bespoke.cta">Discuter de votre projet</span>
+            <span class="dir-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Atelier -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="contact.eyebrow">Contact & Atelier</span>
+          </p>
+          <h2 class="section-title" data-i18n="contact.title">
+            Parlons de la pièce que vous recherchez.
+          </h2>
+          <p class="body-copy" data-i18n="contact.subtitle">
+            Besoin d'une photo supplémentaire, d'un conseil déco ou d'un tarif livraison ? Notre équipe vous répond rapidement sur WhatsApp ou par e-mail.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt data-i18n="contact.addressLabel">Adresse</dt>
+              <dd data-i18n="contact.addressValue">14 Derb Seffarine, Médina de Fès, Maroc</dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.phoneLabel">WhatsApp / Tél.</dt>
+              <dd>
+                <a href="#" class="text-link" data-wa-general target="_blank" rel="noopener noreferrer" dir="ltr" id="contact-phone">
+                  +212 6 00 00 00 00
+                </a>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.emailLabel">E-mail</dt>
+              <dd>
+                <a href="mailto:bonjour@darzine-artisanat.ma" class="text-link" dir="ltr" id="contact-email">
+                  bonjour@darzine-artisanat.ma
+                </a>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.hoursLabel">Horaires</dt>
+              <dd data-i18n="contact.hoursValue">Lun – Sam · 9h30 – 19h00</dd>
+            </div>
+          </dl>
+
+          <div class="contact-links">
+            <a href="#" class="inline-arrow-link" id="link-maps" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="contact.mapsLink">Voir sur Google Maps</span>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#" class="inline-arrow-link" id="link-instagram" target="_blank" rel="noopener noreferrer">
+              <span>Instagram</span>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#" class="inline-arrow-link" id="link-tiktok" target="_blank" rel="noopener noreferrer">
+              <span>TikTok</span>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="field-name" data-i18n="form.nameLabel">Nom complet</label>
+              <input
+                type="text"
+                id="field-name"
+                name="name"
+                autocomplete="name"
+                required
+                placeholder="Ex. Salma Bennani"
+                data-i18n-placeholder="form.namePlaceholder"
+              />
+            </div>
+
+            <div class="field">
+              <label for="field-contact" data-i18n="form.contactLabel">Téléphone ou e-mail</label>
+              <input
+                type="text"
+                id="field-contact"
+                name="contact"
+                dir="ltr"
+                required
+                placeholder="+212 6..."
+                data-i18n-placeholder="form.contactPlaceholder"
+              />
+            </div>
+
+            <div class="field">
+              <label for="field-subject" data-i18n="form.subjectLabel">Sujet</label>
+              <select id="field-subject" name="subject">
+                <option value="order" data-i18n="form.subjectOrder">Renseignement / Commande d'une pièce</option>
+                <option value="bespoke" data-i18n="form.subjectBespoke">Projet sur-mesure (riad, hôtel, cadeaux)</option>
+                <option value="visit" data-i18n="form.subjectVisit">Visiter l'atelier</option>
+                <option value="other" data-i18n="form.subjectOther">Autre demande</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="field-message" data-i18n="form.messageLabel">Votre message</label>
+              <textarea
+                id="field-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Précisez la pièce, les dimensions ou la ville de livraison..."
+                data-i18n-placeholder="form.messagePlaceholder"
+              ></textarea>
+            </div>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span data-i18n="form.submit">Envoyer via WhatsApp</span>
+              <span class="dir-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="form-hint" data-i18n="form.hint">
+              Votre message s'ouvrira pré-rempli dans WhatsApp pour une réponse plus rapide.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#accueil" class="brand brand--light">
+            <svg class="brand-mark" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+              <rect x="8.5" y="8.5" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.35" />
+              <rect x="8.5" y="8.5" width="15" height="15" transform="rotate(45 16 16)" fill="none" stroke="currentColor" stroke-width="1.35" />
+              <circle cx="16" cy="16" r="1.8" fill="#D2AE72" />
+            </svg>
+            <span class="brand-name" data-i18n="brand.name">Dar Zine</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">
+            Maison d'artisanat marocain contemporain. Façonné à la main à Fès.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Liens de pied de page" data-i18n-aria="a11y.footerNav">
+          <a href="#collections" data-i18n="nav.collections">Collections</a>
+          <a href="#savoir-faire" data-i18n="nav.craft">Savoir-faire</a>
+          <a href="#sur-mesure" data-i18n="nav.bespoke">Sur-mesure</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="footer-langs" role="group" aria-label="Choisir la langue" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="footer-lang-btn is-active" data-lang="fr">Français</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="footer-lang-btn" data-lang="ar" lang="ar">العربية</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="footer-lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 Dar Zine. Tous droits réservés.</p>
+        <p class="footer-note" data-i18n="footer.demoNote">Version démo v1 — Coordonnées et tarifs modifiables.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="#"
+    class="wa-fab"
+    data-wa-general
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contacter l'atelier sur WhatsApp"
+    data-i18n-aria="a11y.waFloat"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+      <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.87-9.87 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+  </a>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div
+      class="modal-dialog"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      tabindex="-1"
+    >
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Fermer la fiche produit"
+        data-i18n-aria="a11y.closeModal"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="modal-category"></span>
+          <span aria-hidden="true">·</span>
+          <span id="modal-ref" dir="ltr"></span>
+        </div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-price" id="modal-price"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <dl class="modal-specs" id="modal-specs"></dl>
+
+        <a
+          href="#"
+          class="btn btn-emerald btn-full"
+          id="modal-wa-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+            <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.87-9.87 9.87Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+          </svg>
+          <span data-i18n="modal.orderCta">Commander sur WhatsApp</span>
+        </a>
+        <p class="modal-note" data-i18n="modal.availabilityNote">
+          Pièce artisanale — confirmation du stock et des frais de livraison par message.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (classic defer for compatibility with both HTTP servers and file://) -->
+  <script defer src="./js/config.js"></script>
+  <script defer src="./js/translations.js"></script>
+  <script defer src="./js/products.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>
